@@ -2,19 +2,20 @@
 
 ## English Mediation in Semantic Similarity Judgments
 
-**Author:** Markella Englezou  
-**University:** University of Amsterdam  
-**Program:** MSc Information Studies (Information Systems Track)    
-**Supervisor:** Jelke Bloem  
-**Thesis Year:** 2026
+**Authors:** Markella Englezou, Jelke Bloem   
+**Affiliation:** University of Amsterdam, Netherlands
 
 ---
 
 ## Overview
 
-This thesis investigates whether multilingual Large Language Models (LLMs) compute semantic similarity in Greek using **language-internal Greek representations** or whether their judgments are influenced by **English-mediated semantic structures**.
+This repository contains the datasets, experimental materials, model outputs, and statistical analyses for the study *Do Multilingual Large Language Models Think in Greek? English Mediation in Semantic Similarity Judgments*.
 
-Using the Greek version of the SimLex-999 benchmark and its English counterpart, the study evaluates how multilingual LLMs handle lexical semantic similarity in a low-resource language and examines the extent of English semantic interference.
+This study investigates whether multilingual Large Language Models (LLMs) compute semantic similarity in Greek using language-internal Greek representations or whether their judgments are influenced by English-mediated semantic structures.
+
+Using the Greek version of the SimLex-999 benchmark and its English counterpart, the study examines how multilingual LLMs handle lexical semantic similarity in a low-resource language and evaluates the extent of cross-lingual semantic interference.
+
+The research combines correlation, regression, and divergence-based analyses to distinguish language-specific semantic competence from cross-lingual alignment.
 
 ---
 
@@ -85,7 +86,7 @@ To what extent do multilingual LLMs rely on language-internal Greek semantic rep
 
 ## Repository Structure
 <pre>
-masters-thesis
+cross-lingual-semantic-interference/
 │   .gitignore
 │   README.md
 │
@@ -132,13 +133,16 @@ masters-thesis
 
 If you use this work, please cite it as:
 
-> Englezou, M. (2026). *Do Multilingual Large Language Models Think in Greek? English Mediation in Semantic Similarity Judgments*.
-> Master's Thesis, University of Amsterdam.
+> Englezou, M., & Bloem, J. (in preparation). *Do Multilingual Large Language Models Think in Greek? English Mediation in Semantic Similarity Judgments*.
 
 ---
 
 ## Contact
 
-*Email:* [markella.englezou@student.uva.nl](mailto:markella.englezou@student.uva.nl)
+*Email:* [markella.egglezou@gmail.com](mailto:markella.egglezou@gmail.com)
 
 ---
+
+## Acknowledgements
+
+This research was conducted as part of the Master's program *Information Studies: Information Systsmes (track)* during the academic year 2025-2026 at the University of Amsterdam. We acknowledge the contributions of the original SimLex-999 benchmark and its Greek adaptation, which made this cross-lingual investigation possible.
